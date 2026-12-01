@@ -230,3 +230,84 @@
 	Expenses:VOIP	$9.99
 	Assets:Checking
 
+2026/11/02	STRIPE TRANSFER; $31,595.61
+	Revenue:MemberDues	-$272.08
+	Assets:Checking
+
+2026/11/02	Zelle payment to Rachel Siciliano 31447647414; $31,404.13
+	Expenses:Programming	$191.48	; Ghosts in the Garden
+	Assets:Checking
+
+2026/11/02	Zelle payment to BUBBLY DYNAMICS 31047662050; $29,871.13
+	Expenses:Rent	$1,533.00
+	Assets:Checking
+
+2026/11/05	AMAZON MKTPL*XD88W8S Amzn.com/bill WA 11/05; $29,855.88
+	Expenses:Purchases:AM4PCComponents	$15.25	; serial cable
+	Assets:Checking
+
+2026/11/09	STRIPE TRANSFER; $30,368.72
+	Revenue:MemberDues	-$512.84
+	Assets:Checking
+
+2026/11/09	PAYPAL TRANSFER; $30,402.53
+	Revenue:MemberDues	-$33.81
+	Assets:Checking
+
+2026/11/09	TARGET.COM * WWW.TARGET.CO MN 11/06; $30,349.25
+	Expenses:Supplies	$53.28	; 60-pack instax film
+	Assets:Checking
+
+2026/11/09	AMAZON MKTPL*WM6535W Amzn.com/bill WA 11/09; $29,942.43
+	Expenses:Purchases:RPAComputer	$406.82
+	Assets:Checking
+
+2026/11/12	PAYPAL *ALIPAYUSINC 172-801-5919 CA 11/10; $29,911.52
+	Expenses:Supplies:Maintenance	$30.91	; Bambulab A1 toolhead
+	Assets:Checking
+
+2026/11/13	PAYPAL TRANSFER; $29,920.83
+	Revenue:MemberDues	-$9.31
+	Assets:Checking
+
+2026/11/13	Zelle payment to MARTIN HAMMETT JPM99d35cft8; $29,910.32
+	Expenses:Purchases:RPAComputer	$10.51	; USB hub
+	Assets:Checking
+
+2026/11/16	STRIPE TRANSFER; $30,777.90
+	Revenue:MemberDues	-$867.58
+	Assets:Checking
+
+2026/11/16	PAYPAL TRANSFER; $30,787.21
+	Revenue:MemberDues	-$9.31
+	Assets:Checking
+
+2026/11/16	AMAZON MKTPL*W57EP3I Amzn.com/bill WA 11/15; $30,718.69
+	Expenses:Supplies	$17.00	; highlight colored paper
+	Expenses:Supplies:Maintenance	$51.52	; back room AC outlet and cord
+	Assets:Checking
+
+2026/11/23	STRIPE TRANSFER; $31,559.01
+	Revenue:MemberDues	-$840.32
+	Assets:Checking
+
+2026/11/23	PAYPAL TRANSFER; $31,592.82
+	Revenue:MemberDues	-$33.81
+	Assets:Checking
+
+2026/11/25	GOOGLE *WEBPASS 800-932-7277 CA 11/24; $31,462.82
+	Expenses:InternetService	$130.00
+	Assets:Checking
+
+2026/11/25	THE HOME DEPOT #1950 CHICAGO IL 693735 11/25; $31,432.85
+	Expenses:Supplies:Maintenance	$29.97	; 10 gauge wire
+	Assets:Checking
+
+2026/11/28	POS DEBIT UBIQUITI INC. +16467807958 NY 0691; $31,422.86
+	Expenses:VOIP	$9.99
+	Assets:Checking
+
+2026/11/30	STRIPE TRANSFER; $32,353.37
+	Revenue:MemberDues	-$930.51
+	Assets:Checking
+
